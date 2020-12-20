@@ -7,14 +7,14 @@ There are a few command line switches (and corresponding .bat files) to launch i
 
 All switches are case sensitive.
 
--screenreseditor
+**-screenreseditor**
 
 Opens the Screen Res Editor.
 
--gamemanager
+**-gamemanager**
 
 Opens the Game Manager.
 
--rombrowser
+**-rombrowser**
 
 Opens the PinMAME ROM Browser
