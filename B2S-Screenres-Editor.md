@@ -1,0 +1,1 @@
+![](https://github.com/xantari/PinCab.Configurator/raw/master/Screenshots/Wiki/B2sScreenresEditor.png)
