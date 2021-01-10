@@ -11,7 +11,7 @@ See [Settings](https://github.com/xantari/PinCab.Configurator/wiki/Settings) for
 The minimum settings you should have setup are the following:
 
 1. B2S Screenres.txt
-2. Atleast one configuration from the Front End Tab
+2. At least one configuration from the Front End Tab
 3. The databases should all be pointing to the https://raw.githubusercontent.com/xantari/Ipdb.Database url's.
 
 # Landing Screen
