@@ -22,10 +22,17 @@ The minimum settings you should have setup are the following:
 2. You should first define a playfield region and then define your backglass and DMD regions.
 3. Pick unique colors for each region.
 4. Be sure to give the "Display Label" a meaningful label. For instance if your backglass contains both the DMD and backglass call it "Backglass & DMD" for 2 screen setups.
+5. The "Save Display Config" button updates the display labels and region information on the associated display. This does not persist to the file system until you go to File >> Save Configuration. You will also be auto-prompted to save when it detects changes have been made in your screen configurations.
 
 # Backups
 
 All configuration data is automatically backed up for you and placed in the \Backups folder in the installation directory.
+
+# Commands
+
+It is recommended you first run the validation commands for each area. This will confirm you screen setup. You MUST setup your screen configurations first however such as defining your playfield, backglass, etc areas.
+
+The Write commands will alter that particular programs screen configuration for you. Only run this after you have examined the validation results.
 
 # Command Line Switches
 
