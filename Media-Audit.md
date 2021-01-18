@@ -1,5 +1,3 @@
-# Media Audit
-
 The media auditor finds unused media that do not match an installed game.
 
 NOTE: This relies on files following exact file naming conventions. Heuristic matching algorithms are not supported as they introduce mismatches / inaccuracies in file determinations. As such it is recommended to turn off ALL partial matching algorithms in the front end.
