@@ -2,9 +2,9 @@ Welcome to the PinCab.Configurator wiki!
 
 # Getting Started
 
-Once you have downloaded the program extra to a location on your hard drive such as C:\PincabConfigurator.
+Once you have downloaded the program extract to a location on your hard drive such as C:\PincabConfigurator.
 
-Once you have launched the program, set the paths to all the various pinball programs you have installed by going to File>>Settings.
+Once you have launched the program (Pincab.Configurator.exe), set the paths to all the various pinball programs you have installed by going to File>>Settings.
 
 See [Settings](https://github.com/xantari/PinCab.Configurator/wiki/Settings) for more information.
 
