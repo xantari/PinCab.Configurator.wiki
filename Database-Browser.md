@@ -12,4 +12,4 @@ You can also double click a row and that will also launch the URL so you can gra
 
 # Settings
 
-The filters and grid column settings will be remembered after you close the form. A separate settings file is maintained to store user preferences on this window in your installation folder called "databasebrowserprefs.json".
+The filters and grid column settings will be remembered after you close the form. The settings file is maintained to store user preferences on this window in your installation folder called "pincabsettings.json".
