@@ -1,7 +1,5 @@
 # Database Browser
 
-The database browser fetches it's content from the database listings here: [Pinball Databases](https://github.com/xantari/VirtualPinball.Databases "Pinball Databases")
-
 During the initial load it may take awhile to load the database as it will try to parse the databases and create a unified database with forward and backwards links amongst related media. It also does tag parsing and some other cleanup activities.
 
 ![Database Browser](https://github.com/xantari/PinCabScreenConfigurator/raw/master/Screenshots/Wiki/DatabaseBrowserScreenshot.png "Database Browser")
