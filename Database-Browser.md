@@ -8,6 +8,15 @@ Github repositories is recommended as it will allow you to crowd source the entr
 
 Databases are in a simple .json format that has all the attributes you would expect to find to document a pinball related file. The database is documented here: [VirtualPinball.Database.Models](https://github.com/xantari/VirtualPinball.Database.Models)
 
+The browser helps you fill in entries by ensuring the following:
+- The URL you enter is globally unique (no duplicate entries)
+- Related Entries are pre-filtered based off of the title to allow adding related entries easier
+- When an entry is removed it will clean up all related entry pointers
+- Ensures the URL/Title are filled in
+- Allows for auto population of certain fields from the IPDB database
+- All times are in UTC so that it is not dependent on a users time zone. This may be tricky to get used to at first, but it also displays your local time zone. This will ensure that when you see table update notifications you won't miss anything due to time zone offset discrepancies.
+- IPDB # validation / URL string data validation
+
 During the initial load it may take awhile to load the database(s) as it will try to parse the databases and create a unified database with forward and backwards links amongst related media. It also does tag parsing and some other cleanup activities.
 
 ![Database Browser](https://github.com/xantari/PinCabScreenConfigurator/raw/master/Screenshots/Wiki/DatabaseBrowserScreenshot.png "Database Browser")
