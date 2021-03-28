@@ -75,7 +75,9 @@ The filters, window positions, grid column widths, window sizes are automaticall
 
 ## Begin and End Date Filters
 
-These filters are remembered when you close the form. This makes it super easy to figure out what was new since you last turned on your machine. Say you left for two weeks. The end date will likely be two weeks ago. Just change your begin and end dates and you'll see all new content across all databases in a single view. Makes keeping your cabinet updated a simple process versus visiting dozens of pages spread across multiple websites, paging through results, cross referencing to your table list. What took hours can now take minutes.
+These filters are remembered when you close the form. This makes it super easy to figure out what was new since you last turned on your machine. Say you left for two weeks. The end date will likely be two weeks ago. Just change your begin and end dates and you'll see all new content across all databases in a single view. Makes keeping your cabinet updated a simple process versus visiting dozens of pages spread across multiple websites, paging through results, cross referencing to your table list. 
+
+What took hours can now take minutes.
 
 # Context Menu
 
