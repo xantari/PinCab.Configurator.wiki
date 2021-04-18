@@ -1,6 +1,7 @@
 - [Introduction](#introduction)
-- [Getting Started (Github Database)](#getting-started-github-database)
+- [Getting Started - Github Database](#getting-started---github-database)
   * [Adding a Database](#adding-a-database)
+  * [Editing Database High level information](#editing-database-high-level-information)
   * [Adding an Entry](#adding-an-entry)
   * [Saving the Database](#saving-the-database)
 - [Auto Save Preferences and Filter Criteria](#auto-save-preferences-and-filter-criteria)
