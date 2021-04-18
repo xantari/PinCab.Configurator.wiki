@@ -60,14 +60,13 @@ For github based databases you will want to link to the CDN Raw data endpoint. E
 
 If your having trouble getting that link, just click the "Raw" button when viewing your initial .json file you created in the repo setup instructions above and you will see it in your browsers URL bar.
 
-![Add Database](https://github.com/xantari/PinCabScreenConfigurator/raw/master/Screenshots/Wiki/DatabaseBrowserEditDatabaseInfo.png "Edit Database Info")
+![Add Database](https://github.com/xantari/PinCabScreenConfigurator/raw/master/Screenshots/Wiki/DatabaseBrowserAddDatabase.png "Add Database")
 
 ## Editing Database High level information
 
 You can add contact information and a description to your database by going to the Utilities >> Database Info menu item.
 
-![Add Database](https://github.com/xantari/PinCabScreenConfigurator/raw/master/Screenshots/Wiki/DatabaseBrowserAddDatabase.png "Add Database")
-
+![Edit Database Info](https://github.com/xantari/PinCabScreenConfigurator/raw/master/Screenshots/Wiki/DatabaseBrowserEditDatabaseInfo.png "Edit Database Info")
 
 ## Adding an Entry
 
