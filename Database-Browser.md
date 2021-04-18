@@ -1,6 +1,6 @@
 # Introduction 
 
-The database browser allows to quickly find content across anything website, FTP, and any other Uri compatible reference.
+The database browser allows to quickly find content across any website, FTP, and any other Uri compatible reference.
 
 The database browser supports local and github repositories.
 
