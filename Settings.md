@@ -1,4 +1,4 @@
-# Settings Page
+# Introduction
 
 The minimum settings you should have setup are the following:
 
