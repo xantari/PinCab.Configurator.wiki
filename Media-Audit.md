@@ -1,5 +1,8 @@
+- [Introduction](#introduction)
 - [Deleting Media](#deleting-media)
 - [Notes](#notes)
+
+# Introduction 
 
 The media auditor finds unused media that do not match an installed game.
 
