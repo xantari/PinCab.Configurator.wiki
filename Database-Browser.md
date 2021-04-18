@@ -6,7 +6,7 @@ The database browser supports local and github repositories.
 
 Github repositories is recommended as it will allow you to crowd source the entries, allow users to enter an issues report (such as a broken link), and provides built in change tracking.
 
-Databases are in a simple .json format that has all the attributes you would expect to find to document a pinball related file. The database is documented here: [VirtualPinball.Database.Models](https://github.com/xantari/VirtualPinball.Database.Models)
+Databases are in a simple .json format that has all the attributes you would expect to document a pinball related file. The database is documented here: [VirtualPinball.Database.Models](https://github.com/xantari/VirtualPinball.Database.Models)
 
 The browser helps you fill in entries by ensuring the following:
 - The URL you enter is globally unique (no duplicate entries)
