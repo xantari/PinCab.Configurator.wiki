@@ -13,7 +13,7 @@ The database browser allows to quickly find content across any website, FTP, and
 
 The database browser supports local and github repositories.
 
-Github repositories is recommended as it will allow you to crowd source the entries, allow users to enter an issues report (such as a broken link), and provides built in change tracking.
+Github repositories are recommended as it will allow you to crowd source the entries, allow users to enter an issues report (such as a broken link), and provides built in change tracking.
 
 Databases are in a simple .json format that has all the attributes you would expect to document a pinball related file. The database is documented here: [VirtualPinball.Database.Models](https://github.com/xantari/VirtualPinball.Database.Models)
 
@@ -30,7 +30,7 @@ During the initial load it may take awhile to load the database(s) as it will tr
 
 ![Database Browser](https://github.com/xantari/PinCabScreenConfigurator/raw/master/Screenshots/Wiki/DatabaseBrowserScreenshot.png "Database Browser")
 
-# Getting Started (Github Database)
+# Getting Started - Github Database
 
 The first thing you want to do for github databases is to create your repository on github. There are lots of tutorials online for that.
 
@@ -59,7 +59,14 @@ For github based databases you will want to link to the CDN Raw data endpoint. E
 
 If your having trouble getting that link, just click the "Raw" button when viewing your initial .json file you created in the repo setup instructions above and you will see it in your browsers URL bar.
 
+![Add Database](https://github.com/xantari/PinCabScreenConfigurator/raw/master/Screenshots/Wiki/DatabaseBrowserEditDatabaseInfo.png "Edit Database Info")
+
+## Editing Database High level information
+
+You can add contact information and a description to your database by going to the Utilities >> Database Info menu item.
+
 ![Add Database](https://github.com/xantari/PinCabScreenConfigurator/raw/master/Screenshots/Wiki/DatabaseBrowserAddDatabase.png "Add Database")
+
 
 ## Adding an Entry
 
