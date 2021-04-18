@@ -1,3 +1,12 @@
+- [Introduction](#introduction)
+- [Getting Started (Github Database)](#getting-started--github-database-)
+  * [Adding a Database](#adding-a-database)
+  * [Adding an Entry](#adding-an-entry)
+  * [Saving the Database](#saving-the-database)
+- [Auto Save Preferences and Filter Criteria](#auto-save-preferences-and-filter-criteria)
+  * [Begin and End Date Filters](#begin-and-end-date-filters)
+- [Context Menu](#context-menu)
+
 # Introduction 
 
 The database browser allows to quickly find content across any website, FTP, and any other Uri compatible reference.
