@@ -1,5 +1,5 @@
 - [Introduction](#introduction)
-- [Getting Started (Github Database)](#getting-started-github-database-)
+- [Getting Started (Github Database)](#getting-started-github-database)
   * [Adding a Database](#adding-a-database)
   * [Adding an Entry](#adding-an-entry)
   * [Saving the Database](#saving-the-database)
